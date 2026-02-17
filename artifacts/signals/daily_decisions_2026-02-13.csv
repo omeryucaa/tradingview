@@ -1,0 +1,8 @@
+Ticker,Date,decision,p_loss,bullish_true_count,bearish_true_count,bullish_hits,bearish_hits,rule_reason_tr,model_reason_tr
+AAPL,2026-02-13,BEKLE,,2,0,"Close>EMA200, EMA50>EMA200",,,
+AMZN,2026-02-13,BEKLE,,2,0,"EMA50>EMA200, RVOL>=1",,,
+GOOGL,2026-02-13,BEKLE,,2,1,"Close>EMA200, EMA50>EMA200",Breakout down,,
+META,2026-02-13,BEKLE,,0,0,,,,
+MSFT,2026-02-13,BEKLE,,0,0,,,,
+NVDA,2026-02-13,BEKLE,,2,1,"Close>EMA200, EMA50>EMA200",WT asagi kesisim,,
+TSLA,2026-02-13,BEKLE,,2,0,"Close>EMA200, EMA50>EMA200",,,
